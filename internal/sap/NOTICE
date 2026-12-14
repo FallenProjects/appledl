@@ -1,0 +1,40 @@
+SAP algorithms and fixed mathematical tables adapted from ApplePackage
+https://github.com/Lakr233/ApplePackage (revision 773583a), and its
+TypeScript port https://github.com/Lakr233/AssppWeb.
+Copyright (c) 2026 ApplePackage contributors
+
+MIT License
+
+Copyright (c) 2025 Lakr233
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Fixed resources:
+byte-tables.bin: 51200 bytes; SHA-256 a40bb580f1012b06b8b257926b76bb02ec98033f6399da2143c963d36dbe0aae
+word-tables.bin: 73728 bytes; SHA-256 6eeffb5e403a54a3b51baa67cf0b7abc23271da404fef4cae9e06c9753833340
+carry-masks.bin: 964 bytes; SHA-256 f0396c6119faafecc811c33a61433faacbfb685d157f198da920183b240285d0
+f2-tables.bin: 18432 bytes; SHA-256 f811dd378e1e8e05a9d3697111c4fb1d4afe2acdf81a1fcde69fe231bc975876
+
+byte-tables: byte substitutions for the session block cipher.
+word-tables: little-endian 32-bit mixing tables for its rounds.
+carry-masks: masks with prime periods 233, 239, 241 and 251.
+f2-tables: substitutions and linear transforms for the F2 key schedule.
+parameters.go: fixed permutations, row/column masks, F1 Feistel constants
+and F2 round routing. No resource contains executable instructions or
+server-issued session data.
