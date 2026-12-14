@@ -8,6 +8,30 @@ advertised formats, and licensed ALAC acquisition and decryption. It builds with
 `CGO_ENABLED=0`; it does not load DLLs/shared libraries or require Android, an
 emulator, a JIT, or FFmpeg. Filesystem operations use Go's standard library.
 
+## Educational and research use
+
+AppleDL is an independent project intended for education, protocol research,
+and interoperability experiments. Its source documents how an Apple Music
+client handles authentication, metadata, and licensed media processing.
+
+- Use only accounts you own or have explicit permission to use, with any
+  required subscription or entitlement.
+- Access and process only content you are authorized to use. Respect copyright,
+  applicable laws, Apple's service terms, and the rights of content owners.
+- Do not use this project for piracy, unauthorized redistribution, account abuse,
+  sharing credentials, or evading subscription and access requirements.
+- Keep account credentials, saved sessions, license material, and downloaded
+  media private. Never include them in public issues or pull requests.
+
+AppleDL is not affiliated with, endorsed by, or supported by Apple Inc. Users
+are responsible for their use of the software. This notice describes the
+project's intended use; it does not grant rights to third-party content or
+replace applicable service terms.
+
+For concerns about material included in this repository, please
+[open an issue](https://github.com/FallenProjects/appledl/issues) identifying
+the relevant files and the concern. Do not include private account information.
+
 ## Quick start
 
 Requires Go 1.27 or newer. Add the library to your Go module:
